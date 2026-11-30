@@ -1697,7 +1697,7 @@ packages:
   requires_dist:
   - argparse-dataclass>=2.0.0
   - configargparse>=1.7
-  - packaging>=24.0,<26.0
+  - packaging>=24.0,<27.0
   requires_python: '>=3.8'
 - pypi: https://files.pythonhosted.org/packages/5c/2c/4422eb14884bb4955ce65819799ff6452dcd3aa5f8e158540a287877bbcf/snakemake_interface_executor_plugins-9.4.0-py3-none-any.whl
   name: snakemake-interface-executor-plugins
